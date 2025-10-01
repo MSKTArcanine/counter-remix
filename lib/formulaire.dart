@@ -29,7 +29,7 @@ class Formulaire extends StatelessWidget {
           ),
           IconButton(
             onPressed: () => _controller.clear(),
-            icon: Icon(Icons.loop),
+            icon: const Icon(Icons.loop),
           ),
         ],
       ),
