@@ -1,6 +1,7 @@
 import 'package:counter_remix/dialog_error.dart';
 import 'package:counter_remix/utils/check.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 class Formulaire extends StatelessWidget {
   final TextEditingController _controller = TextEditingController();
@@ -22,6 +23,7 @@ class Formulaire extends StatelessWidget {
         children: [
           TextFormField(
             controller: _controller,
+            inputFormatters: [FilteringTextInputFormatter.digitsOnly],
             keyboardType: TextInputType.number,
             onFieldSubmitted: (v) {
               onSubmit(checkV(v, showError, _controller));
